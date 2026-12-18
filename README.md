@@ -7,7 +7,7 @@
   
   <br/><br/>
   
-  <a href="https://linkedin.com/in/alex-candela" target="_blank">
+  <a href="https://www.linkedin.com/in/alex-candela-b31956228/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://myportfolio-nu-lilac.vercel.app/" target="_blank">
@@ -23,11 +23,15 @@
 
 ### 👨‍💻 About Me
 
-I'm a developer from **Barcelona** obsessed with efficiency. I don't just write code; I build solutions that solve real-world headaches.
+Full stack web developer from **Barcelona** (Laravel & Angular) who knows logistics from the inside: I've worked in warehouses, so I build software for real operational problems. I use AI to move faster — I define, review and verify.
 
-- 🔭 **Current Project:** Building [StockFast](https://stockfast.vercel.app), a resale marketplace platform optimized for speed.
-- 🛠 **Stack Focus:** Mastering Clean Architecture in **Laravel** and reactivity in **Angular**.
-- ⚡ **Fun fact:** I love building tools to **automate my own repetitive tasks** (and analyzing vehicle specs for fun).
+### 🚀 Projects
+
+| Project | What it is | Links |
+| :--- | :--- | :--- |
+| **StockClue** | Helps warehouse supervisors find the cause of stock discrepancies. *In development.* | — |
+| **Stockfast** | Inventory, sales and profit management for resellers. Angular + Laravel + PostgreSQL. | [Demo](https://stockfast.vercel.app/login?demo=1) · [Code](https://github.com/alexcandela/stockfast) |
+| **Geturplan** | Community to discover and share plans across Spain, with photos, map, likes and comments. | [Live](https://geturplanfrontend.vercel.app/) |
 
 <br/>
 
